@@ -1,0 +1,4 @@
+interface:
+  display_name: "Poster to Video"
+  short_description: "Turn one poster into a 15s vertical promo video package."
+  default_prompt: "Use $poster-to-video with my uploaded poster image. Analyze the poster first, then create a 15-second 9:16 promotional video plan, Seedance-style Chinese prompt, and preflight checklist."

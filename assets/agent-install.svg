@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-label="Agent install prompt">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#101827"/></linearGradient>
+    <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#35d8ff"/><stop offset="1" stop-color="#ff4fd8"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity=".3"/></filter>
+  </defs>
+  <rect width="1400" height="520" rx="32" fill="url(#bg)"/>
+  <g font-family="Inter,Segoe UI,Arial">
+    <text x="64" y="76" font-size="36" font-weight="850" fill="#f8fafc">No-brainer install for agents</text>
+    <text x="64" y="116" font-size="19" fill="#9fb5c8">Paste the repository URL into Codex or Claude Code and ask it to install the skill.</text>
+  </g>
+  <g transform="translate(76 160)" filter="url(#shadow)">
+    <rect width="1248" height="252" rx="24" fill="#0f172a" stroke="#334155"/>
+    <rect width="1248" height="54" rx="24" fill="#111827"/>
+    <circle cx="34" cy="27" r="7" fill="#ff5f57"/>
+    <circle cx="58" cy="27" r="7" fill="#ffbd2e"/>
+    <circle cx="82" cy="27" r="7" fill="#28c840"/>
+    <text x="114" y="35" font-family="Consolas,Menlo,monospace" font-size="16" fill="#94a3b8">agent prompt</text>
+    <text x="42" y="104" font-family="Consolas,Menlo,monospace" font-size="25" fill="#e5e7eb">Install this Agent Skill from GitHub:</text>
+    <text x="42" y="150" font-family="Consolas,Menlo,monospace" font-size="25" fill="#67e8f9">https://github.com/LeechQAQ/poster-to-video</text>
+    <text x="42" y="196" font-family="Consolas,Menlo,monospace" font-size="25" fill="#e5e7eb">Then use </text>
+    <text x="158" y="196" font-family="Consolas,Menlo,monospace" font-size="25" font-weight="800" fill="#ff7adf">$poster-to-video</text>
+    <text x="390" y="196" font-family="Consolas,Menlo,monospace" font-size="25" fill="#e5e7eb"> with my uploaded poster.</text>
+    <rect x="42" y="222" width="590" height="5" rx="2.5" fill="url(#bar)"/>
+  </g>
+  <g transform="translate(76 444)" font-family="Inter,Segoe UI,Arial">
+    <rect width="230" height="42" rx="21" fill="#13243a" stroke="#2b4b68"/>
+    <text x="24" y="28" font-size="16" font-weight="700" fill="#c8f8ff">Codex ready</text>
+    <rect x="250" width="250" height="42" rx="21" fill="#1a1733" stroke="#4d3f86"/>
+    <text x="274" y="28" font-size="16" font-weight="700" fill="#eadcff">Claude Code ready</text>
+    <rect x="520" width="300" height="42" rx="21" fill="#14251f" stroke="#2d6b51"/>
+    <text x="544" y="28" font-size="16" font-weight="700" fill="#d7ffe9">No API key in repo</text>
+  </g>
+</svg>

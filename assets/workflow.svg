@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" role="img" aria-label="Poster to Video workflow">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#071826"/></linearGradient>
+    <linearGradient id="accent" x1="0" x2="1"><stop offset="0" stop-color="#35d8ff"/><stop offset="1" stop-color="#ff4fd8"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1400" height="420" rx="28" fill="url(#bg)"/>
+  <g font-family="Inter,Segoe UI,Arial">
+    <text x="56" y="70" font-size="34" font-weight="800" fill="#f8fafc">From static poster to video-ready package</text>
+    <text x="56" y="108" font-size="18" fill="#9fb5c8">The skill keeps the agent disciplined: inspect, prioritize, script, validate, generate.</text>
+  </g>
+  <g transform="translate(60 165)" font-family="Inter,Segoe UI,Arial">
+    <g>
+      <rect width="198" height="142" rx="18" fill="#111827" stroke="#334155"/>
+      <circle cx="44" cy="42" r="18" fill="#35d8ff" filter="url(#glow)"/>
+      <text x="28" y="48" font-size="20" font-weight="800" fill="#00111f">1</text>
+      <text x="28" y="88" font-size="22" font-weight="800" fill="#fff">Read poster</text>
+      <text x="28" y="118" font-size="15" fill="#a8bed2">Visible text, QR, layout</text>
+    </g>
+    <path d="M210 70 H272" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+    <g transform="translate(286 0)">
+      <rect width="198" height="142" rx="18" fill="#111827" stroke="#334155"/>
+      <circle cx="44" cy="42" r="18" fill="#7c5cff" filter="url(#glow)"/>
+      <text x="28" y="48" font-size="20" font-weight="800" fill="#fff">2</text>
+      <text x="28" y="88" font-size="22" font-weight="800" fill="#fff">Prioritize</text>
+      <text x="28" y="118" font-size="15" fill="#a8bed2">Keep, weaken, never invent</text>
+    </g>
+    <path d="M496 70 H558" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+    <g transform="translate(572 0)">
+      <rect width="198" height="142" rx="18" fill="#111827" stroke="#334155"/>
+      <circle cx="44" cy="42" r="18" fill="#ff4fd8" filter="url(#glow)"/>
+      <text x="28" y="48" font-size="20" font-weight="800" fill="#fff">3</text>
+      <text x="28" y="88" font-size="22" font-weight="800" fill="#fff">Plan shots</text>
+      <text x="28" y="118" font-size="15" fill="#a8bed2">5-7 purposeful scenes</text>
+    </g>
+    <path d="M782 70 H844" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+    <g transform="translate(858 0)">
+      <rect width="198" height="142" rx="18" fill="#111827" stroke="#334155"/>
+      <circle cx="44" cy="42" r="18" fill="#35d8ff" filter="url(#glow)"/>
+      <text x="28" y="48" font-size="20" font-weight="800" fill="#00111f">4</text>
+      <text x="28" y="88" font-size="22" font-weight="800" fill="#fff">Write prompt</text>
+      <text x="28" y="118" font-size="15" fill="#a8bed2">Seedance-style Chinese</text>
+    </g>
+    <path d="M1068 70 H1130" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+    <g transform="translate(1144 0)">
+      <rect width="198" height="142" rx="18" fill="#111827" stroke="#334155"/>
+      <circle cx="44" cy="42" r="18" fill="#22c55e" filter="url(#glow)"/>
+      <text x="28" y="48" font-size="20" font-weight="800" fill="#001408">5</text>
+      <text x="28" y="88" font-size="22" font-weight="800" fill="#fff">Validate</text>
+      <text x="28" y="118" font-size="15" fill="#a8bed2">Length, labels, text safety</text>
+    </g>
+  </g>
+</svg>

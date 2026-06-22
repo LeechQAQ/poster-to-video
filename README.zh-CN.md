@@ -12,7 +12,7 @@
 
 [English](./README.md) · [案例页](./docs/showcase.md) · [Skill 入口](./skills/poster-to-video/SKILL.md)
 
-![Poster to Video hero](./assets/hero.svg)
+![Poster to Video hero](./assets/hero.png)
 
 ## 为什么需要它
 
@@ -32,10 +32,13 @@
 
 | 输入海报 | 输出视频 |
 | --- | --- |
-| <img src="./examples/images/618-template-poster.jpg" width="260" alt="618 活动海报输入"> | <video src="./examples/videos/618-template-video-1.mp4" controls width="260"></video><br>成片 1 |
-| <img src="./examples/images/618-template-poster.jpg" width="260" alt="618 活动海报输入"> | <video src="./examples/videos/618-template-video-2.mp4" controls width="260"></video><br>成片 2 |
+| <img src="./examples/images/618-template-poster-full.png" width="260" alt="618 活动海报输入"> | <video src="https://media.hidreamai.com/eb986ecc-8b76-4b7d-b14d-56c866659faf.mp4" controls width="260"></video><br>成片 1 |
+| <img src="./examples/images/duanwu-worldcup-poster.png" width="260" alt="端午世界杯活动海报输入"> | <video src="https://media.hidreamai.com/1b821d95-507a-4532-b946-61a1d767980e.mp4" controls width="260"></video><br>成片 2 |
 
-如果某些 Markdown 查看器不显示视频控件，可以直接打开 [`examples/videos`](./examples/videos/) 里的 MP4 文件。
+如果某些 Markdown 查看器不显示视频控件，可以直接打开视频 URL：
+
+- https://media.hidreamai.com/eb986ecc-8b76-4b7d-b14d-56c866659faf.mp4
+- https://media.hidreamai.com/1b821d95-507a-4532-b946-61a1d767980e.mp4
 
 ## 安装
 
@@ -139,7 +142,6 @@ poster-to-video/
   assets/
   examples/
     images/
-    videos/
   skills/poster-to-video/
     SKILL.md
     forms.md
@@ -155,7 +157,7 @@ poster-to-video/
 - 运行时不依赖本机私有路径。
 - 二维码受保护：如果输入图本来有二维码，可以保留原二维码；如果没有，不允许模型生成新二维码。
 - 所有卖点基于海报可见事实和用户补充事实，不虚构价格、认证、背书或数据。
-- 示例视频以公开 MP4 存在仓库里，Output 可以直接观看。
+- 示例视频使用公开 MP4 URL 嵌入，支持视频控件的 Markdown 查看器里可以直接观看。
 
 ## License
 

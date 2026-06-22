@@ -12,7 +12,7 @@
 
 [中文说明](./README.zh-CN.md) · [Showcase](./docs/showcase.md) · [Skill entry](./skills/poster-to-video/SKILL.md)
 
-![Poster to Video hero](./assets/hero.svg)
+![Poster to Video hero](./assets/hero.png)
 
 ## Why It Exists
 
@@ -32,10 +32,13 @@ Image-to-video models can make beautiful motion, but poster marketing videos fai
 
 | Input poster | Output video |
 | --- | --- |
-| <img src="./examples/images/618-template-poster.jpg" width="260" alt="618 campaign poster input"> | <video src="./examples/videos/618-template-video-1.mp4" controls width="260"></video><br>Creative run 1 |
-| <img src="./examples/images/618-template-poster.jpg" width="260" alt="618 campaign poster input"> | <video src="./examples/videos/618-template-video-2.mp4" controls width="260"></video><br>Creative run 2 |
+| <img src="./examples/images/618-template-poster-full.png" width="260" alt="618 campaign poster input"> | <video src="https://media.hidreamai.com/eb986ecc-8b76-4b7d-b14d-56c866659faf.mp4" controls width="260"></video><br>Creative run 1 |
+| <img src="./examples/images/duanwu-worldcup-poster.png" width="260" alt="Dragon Boat Festival and World Cup poster input"> | <video src="https://media.hidreamai.com/1b821d95-507a-4532-b946-61a1d767980e.mp4" controls width="260"></video><br>Creative run 2 |
 
-If your Markdown viewer strips video controls, open the local MP4 files in [`examples/videos`](./examples/videos/).
+If your Markdown viewer strips video controls, open the video URLs directly:
+
+- https://media.hidreamai.com/eb986ecc-8b76-4b7d-b14d-56c866659faf.mp4
+- https://media.hidreamai.com/1b821d95-507a-4532-b946-61a1d767980e.mp4
 
 ## Install
 
@@ -139,7 +142,6 @@ poster-to-video/
   assets/
   examples/
     images/
-    videos/
   skills/poster-to-video/
     SKILL.md
     forms.md
@@ -155,7 +157,7 @@ poster-to-video/
 - No private local paths are required at runtime.
 - QR codes are protected: the skill may preserve a QR code already visible in the input image, but it tells the model not to invent a new one.
 - Claims are grounded in visible poster facts and user-provided facts only.
-- Demo videos are stored as public MP4 examples so the output can be watched directly from the repository.
+- Demo videos are embedded from public MP4 URLs so the output can be watched directly in supported Markdown viewers.
 
 ## License
 
